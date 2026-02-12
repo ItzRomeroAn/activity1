@@ -1,0 +1,14 @@
+C:\Users\Asus\source\repos\Actividad mayor o menor de edad\Actividad mayor o menor de edad\obj\Debug\net10.0\Actividad mayor o menor de edad.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\source\repos\Actividad mayor o menor de edad\Actividad mayor o menor de edad\obj\Debug\net10.0\Actividad mayor o menor de edad.AssemblyInfoInputs.cache
+C:\Users\Asus\source\repos\Actividad mayor o menor de edad\Actividad mayor o menor de edad\obj\Debug\net10.0\Actividad mayor o menor de edad.AssemblyInfo.cs
+C:\Users\Asus\source\repos\Actividad mayor o menor de edad\Actividad mayor o menor de edad\obj\Debug\net10.0\Actividad mayor o menor de edad.csproj.CoreCompileInputs.cache
+C:\Users\Asus\source\repos\Actividad mayor o menor de edad\Actividad mayor o menor de edad\bin\Debug\net10.0\Actividad mayor o menor de edad.exe
+C:\Users\Asus\source\repos\Actividad mayor o menor de edad\Actividad mayor o menor de edad\bin\Debug\net10.0\Actividad mayor o menor de edad.deps.json
+C:\Users\Asus\source\repos\Actividad mayor o menor de edad\Actividad mayor o menor de edad\bin\Debug\net10.0\Actividad mayor o menor de edad.runtimeconfig.json
+C:\Users\Asus\source\repos\Actividad mayor o menor de edad\Actividad mayor o menor de edad\bin\Debug\net10.0\Actividad mayor o menor de edad.dll
+C:\Users\Asus\source\repos\Actividad mayor o menor de edad\Actividad mayor o menor de edad\bin\Debug\net10.0\Actividad mayor o menor de edad.pdb
+C:\Users\Asus\source\repos\Actividad mayor o menor de edad\Actividad mayor o menor de edad\obj\Debug\net10.0\Actividad mayor o menor de edad.dll
+C:\Users\Asus\source\repos\Actividad mayor o menor de edad\Actividad mayor o menor de edad\obj\Debug\net10.0\refint\Actividad mayor o menor de edad.dll
+C:\Users\Asus\source\repos\Actividad mayor o menor de edad\Actividad mayor o menor de edad\obj\Debug\net10.0\Actividad mayor o menor de edad.pdb
+C:\Users\Asus\source\repos\Actividad mayor o menor de edad\Actividad mayor o menor de edad\obj\Debug\net10.0\Actividad mayor o menor de edad.genruntimeconfig.cache
+C:\Users\Asus\source\repos\Actividad mayor o menor de edad\Actividad mayor o menor de edad\obj\Debug\net10.0\ref\Actividad mayor o menor de edad.dll
